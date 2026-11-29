@@ -1,0 +1,1 @@
+{"schema":"wf-plugin-signature/1","public_key":"8d14f132abccc721d1f3a9512a55e20af108f845c0159051f8b9700d9adc2dff","value":"c3fd5f815804e76ac0b7fe9b85bba061c8e4208b3a0e8f1cf00ef96423505d455ab6c80efab0835ab383e2f5f7b6ef84c9765ae5eb5e3fcc308ce2cfceeb6e03"}
