@@ -1,1 +1,1 @@
-{"schema":"wf-plugin-signature/1","public_key":"8d14f132abccc721d1f3a9512a55e20af108f845c0159051f8b9700d9adc2dff","value":"fab3a4debfe895c8341c36ae988ed893d46a6af0384b1bdaa57f819af0616dd44fada0df94001af54c36fc9336f94b4c4e3e1007fb030187c2c96f92bac7a802"}
+{"schema":"wf-plugin-signature/1","public_key":"8d14f132abccc721d1f3a9512a55e20af108f845c0159051f8b9700d9adc2dff","value":"d24f300466c821ebefb7a07bdacaf4ec3f51b313a8bc0a6c0bdaf86bfc4b98cd7ba391da48d917da342c990358add1c0ff01c539b47136f0a79bfeccbaabb000"}
